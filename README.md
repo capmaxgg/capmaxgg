@@ -39,8 +39,8 @@ I’m a full-stack developer and the founder of CapMax Studio, with one year of 
 
 | Project | What it is |
 | --- | --- |
-| [@capmaxgg on YouTube](https://www.youtube.com/@capmaxgg) | My gaming channel |
-| [capmaxgg.wordpress.com](https://capmaxgg.wordpress.com) | My portfolio and channel website |
+| [@capmaxgg](https://www.youtube.com/@capmaxgg) | Profile README |
+| [capmaxgg.wordpress.com](https://capmaxgg.wordpress.com) | Portfolio |
 
 <!--
 ## Education
